@@ -1,0 +1,20 @@
+{
+  "name": "@job-firewall/extension",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome MV3 extension for scanning active job pages with Job Firewall.",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "zip": "wxt zip"
+  },
+  "dependencies": {
+    "@job-firewall/schemas": "file:../../packages/schemas"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "wxt": "^0.20.0"
+  }
+}

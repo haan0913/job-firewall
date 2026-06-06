@@ -1,0 +1,38 @@
+﻿{
+  "name": "@job-firewall/schemas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared runtime validation schemas and TypeScript contracts for Job Firewall.",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    },
+    "./pageScan": {
+      "types": "./dist/src/pageScan.d.ts",
+      "import": "./dist/src/pageScan.js"
+    },
+    "./aiVerdict": {
+      "types": "./dist/src/aiVerdict.d.ts",
+      "import": "./dist/src/aiVerdict.js"
+    }
+  },
+  "files": [
+    "dist/src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

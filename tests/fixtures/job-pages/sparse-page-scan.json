@@ -1,0 +1,12 @@
+﻿{
+  "schemaVersion": "page_scan.v1",
+  "url": "https://example.com/jobs/generic-role",
+  "title": "Great Opportunity",
+  "visibleText": "Great opportunity available. Apply today to learn more.",
+  "headings": [{ "level": 1, "text": "Great Opportunity" }],
+  "detected": {
+    "sourcePlatform": "Example Jobs"
+  },
+  "contentHash": "sha256-sparse-fixture",
+  "timestamp": "2026-05-27T12:00:00.000Z"
+}

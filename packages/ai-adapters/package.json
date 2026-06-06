@@ -1,0 +1,31 @@
+﻿{
+  "name": "@job-firewall/ai-adapters",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Provider adapter boundaries for turning page_scan.v1 into ai_verdict.v1.",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "@job-firewall/schemas": "file:../schemas"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

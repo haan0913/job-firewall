@@ -1,0 +1,18 @@
+﻿name = "job-firewall-backend"
+main = "src/index.ts"
+compatibility_date = "2026-05-27"
+
+# Local development defaults only. Do not place real secrets in this file.
+[vars]
+AUTH_MODE = "dev_header"
+DAILY_SCAN_LIMIT = "25"
+
+[[d1_databases]]
+binding = "JOB_FIREWALL_DB"
+database_name = "job-firewall-dev"
+database_id = "00000000-0000-0000-0000-000000000000" # placeholder only; replace outside Git for real deploys
+
+[[kv_namespaces]]
+binding = "VERDICT_CACHE"
+id = "00000000000000000000000000000000" # placeholder only; replace outside Git for real deploys
+preview_id = "00000000000000000000000000000000" # placeholder only for wrangler dev preview

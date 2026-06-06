@@ -1,0 +1,49 @@
+﻿# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+
+# Build outputs
+dist/
+build/
+.output/
+out/
+coverage/
+*.tsbuildinfo
+
+# Extension artifacts
+.wxt/
+.output-chrome-mv3/
+*.crx
+*.pem
+web-ext-artifacts/
+
+# Cloudflare / Workers artifacts
+.wrangler/
+.dev.vars
+.dev.vars.*
+wrangler.toml.local
+
+# Firebase artifacts
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and caches
+*.log
+.cache/
+.tmp/
+tmp/
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+﻿{
+  "schemaVersion": "page_scan.v1",
+  "url": "https://example.com/jobs/marketing-representative",
+  "title": "Entry Level Marketing Representative - Immediate Start",
+  "selectedText": "This is a commission only field marketing and fundraising role with uncapped commission.",
+  "visibleText": "Join our competitive team environment as an Entry Level Marketing Representative. This is a commission only field marketing and fundraising role with uncapped commission. No experience necessary and rapid advancement is available for sports minded candidates.",
+  "headings": [{ "level": 1, "text": "Entry Level Marketing Representative" }],
+  "detected": {
+    "jobTitle": "Entry Level Marketing Representative",
+    "company": "Growth Outreach Group",
+    "employmentType": "Independent contractor",
+    "sourcePlatform": "Example Jobs"
+  },
+  "contentHash": "sha256-direct-sales-fixture",
+  "timestamp": "2026-05-27T12:00:00.000Z"
+}
